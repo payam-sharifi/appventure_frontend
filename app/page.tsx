@@ -40,7 +40,7 @@ export default function Home() {
     
         <Banner />
         <SectionOne />
-        <SectionTwo />
+        {/* <SectionTwo /> */}
         <SectionThree />
         <SectionFour />
         <SectionFive />

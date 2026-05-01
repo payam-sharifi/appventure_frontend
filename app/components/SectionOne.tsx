@@ -6,11 +6,11 @@ import {
 } from "@/lib/demoUrls";
 
 const SectionOne = () => (
-  <section id="one" className="spotlight style1 bottom">
+  <section id="one"  className="spotlight style1 bottom">
     <span className="image fit main">
-      <img src="images/pic02.jpg" alt="" />
+      <img src="images/visitagent.png" alt="" />
     </span>
-    <div className="content">
+    <div className="content" >
       <div className="container">
         <div className="row">
           <div className="col-4 col-12-medium">
@@ -37,7 +37,7 @@ const SectionOne = () => (
           </div>
         </div>
 
-        <div id="bookflow" style={{ marginTop: "3em" }}>
+        <div id="bookflow" style={{ marginTop: "8em" }}>
           <header className="major">
             <h2>So sieht Bookflow aus</h2>
             <p>
@@ -62,7 +62,7 @@ const SectionOne = () => (
           >
             <span className="image" style={{ display: "block", margin: 0 }}>
               <img
-                src="/images/bookflow-demo-provider.png"
+                src="/images/adminagent.gif"
                 alt="Bookflow: Auswahl der Serviceperson"
                 width={160}
                 height={346}
@@ -77,10 +77,10 @@ const SectionOne = () => (
             </span>
             <span className="image" style={{ display: "block", margin: 0 }}>
               <img
-                src="/images/bookflow-demo-calendar.png"
+                src="/images/bookflowagent.gif"
                 alt="Bookflow: Kalender und Verfügbarkeit"
                 width={160}
-                height={346}
+                height={400}
                 style={{
                   maxWidth: "160px",
                   width: "100%",
@@ -103,71 +103,11 @@ const SectionOne = () => (
               <strong>KI-Agent</strong> um – damit Besucher Sie finden,
               Vertrauen fassen und Termine klar sowie per Gespräch buchen können.
             </p>
-            <div
-              style={{
-                marginTop: "1.25em",
-                marginBottom: "1.35em",
-                padding: "1rem 1.25rem",
-                borderLeft: "4px solid #e44c65",
-                background: "rgba(228, 76, 101, 0.09)",
-                borderRadius: "6px",
-              }}
-            >
-              <p style={{ margin: 0, fontWeight: 700 }}>
-                Buchung per KI – für Kunden und für Ihr Team
-              </p>
-              <p style={{ margin: "0.65em 0 0", marginBottom: 0 }}>
-                Sowohl auf der{" "}
-                <strong>Kundenoberfläche</strong> (Buchungs-Demo) als auch im{" "}
-                <strong>Anbieter-Dashboard</strong> erledigt der{" "}
-                <strong>KI-Agent</strong> Kernaufgaben im Chat:
-                Termine <strong>buchen</strong>, <strong>bearbeiten</strong> und{" "}
-                <strong>löschen</strong> – ohne Menüs, rein über das Gespräch.
-              </p>
-            </div>
-            <p>
-              <strong>Testen Sie die Demos:</strong> Unter{" "}
-              <a
-                href={CUSTOMER_BOOKING_DEMO_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                demo-termin.appventuregmbh.com
-              </a>{" "}
-              testen Sie die Kundenbuchung inklusive KI-Agent. Unter{" "}
-              <a
-                href={PROVIDER_DASHBOARD_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                termin.appventuregmbh.com
-              </a>{" "}
-              öffnen Sie das Anbieter-Dashboard – ebenfalls mit Chat für Termine.
-              Über das{" "}
-              <a href="#five">Kontaktformular unten</a> besprechen wir Ihr
-              Projekt und Ihre Bestellung.
-            </p>
+          
+           
           </div>
 
-          <footer className="major" style={{ marginTop: "2em" }}>
-            <ul className="actions special">
-              <li>
-                <a
-                  href={CUSTOMER_BOOKING_DEMO_URL}
-                  className="button primary"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Live-Demo testen
-                </a>
-              </li>
-              <li>
-                <a href="#five" className="button">
-                  Angebot anfragen
-                </a>
-              </li>
-            </ul>
-          </footer>
+         
         </div>
       </div>
     </div>

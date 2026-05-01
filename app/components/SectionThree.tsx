@@ -18,15 +18,11 @@ const SectionThree = () => (
         <strong> Verfügbarkeiten</strong> festlegen. So bleibt Ihre Terminlage
         nachvollziehbar und anpassbar.
       </p>
-      <p>
-        <strong>Vollständig anpassbar:</strong> Texte, Sprachen, Farben, Ablauf
-        und Darstellung richten wir an Ihre Marke und Ihre Prozesse aus – nahezu
-        jedes Detail können wir gemeinsam auf Ihre Anforderungen abstimmen.
-      </p>
+     
       <ul className="actions">
         <li>
           <a
-            href="https://demo-termin.appventuregmbh.com"
+            href="https://termin.appventuregmbh.com"
             className="button primary"
             target="_blank"
             rel="noopener noreferrer"

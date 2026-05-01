@@ -1,35 +1,31 @@
 import React from "react";
 
-const DEMO_URL = "https://demo-termin.appventuregmbh.com";
+import { CUSTOMER_BOOKING_DEMO_URL } from "@/lib/demoUrls";
 
 const SectionTwo = () => (
   <section id="two" className="spotlight style2 right">
     <span className="image fit main">
-      <img src="/images/pic03.jpg" alt="" />
+      <img
+        src="/images/visitagent.png"
+        alt="Bookflow KI-Agent: Terminauswahl und Buchung im Chat"
+      />
     </span>
     <div className="content">
       <header>
-        <h2>Professionell auftreten – für Ihre Kundschaft</h2>
-        <p>Terminbuchung in wenigen Klicks</p>
+        <h2>In Sekunden zum Wunschtermin – mit dem Bookflow-KI-Agenten</h2>
+        <p>Ein kurzer Chat statt endloser Klicks – Ihre Gäste sparen echte Zeit</p>
       </header>
       <p>
-        Bookflow macht den Ablauf für Ihre Kundinnen und Kunden so einfach wie
-        möglich: Leistung wählen, Anbieter oder Ressource auswählen, Datum und
-        Uhrzeit finden – ohne Umwege. So bleibt der Eindruck professionell und
-        Ihr Alltag entlastet sich von unnötigen Telefonaten und E-Mail-Pingpong.
+        Ihre Besucher sagen einfach, was sie möchten – und der{" "}
+        <strong>KI-Agent</strong> führt sie zielsicher zur passenden Leistung
+        und dem nächsten freien Slot: buchen, anpassen, bestätigen –{" "}
+        <strong>in wenigen Sekunden</strong>, nicht in Minuten. Kein Pingpong
+        über E-Mail, kein Hin- und Hertelefonieren: Der erste Eindruck bleibt
+        professionell, der Ablauf fühlt sich dabei fast magisch leicht an.
       </p>
-      <p>
-        Sie möchten sehen, wie sich das anfühlt? In der{" "}
-        <a href={DEMO_URL} target="_blank" rel="noopener noreferrer">
-          Live-Demo
-        </a>{" "}
-        können Sie den kompletten Buchungsweg ausprobieren – überzeugen Sie sich
-        selbst, bevor Sie sich entscheiden.
-      </p>
+  
     </div>
-    <a href="#three" className="goto-next scrolly">
-      Weiter
-    </a>
+  
   </section>
 );
 

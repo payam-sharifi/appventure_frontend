@@ -27,11 +27,55 @@ body {
   }
 }
 
+/* Section #one: tall copy + “bottom” spotlight — absolute + bottom:0 anchors the panel
+ * to the viewport floor; intrinsic height ignores abs children, so the intro row is
+ * clipped above. Use normal flow so the section grows with content. */
+#one.spotlight {
+  height: auto;
+  min-height: 100vh;
+  overflow: visible;
+}
+
+#one.spotlight.bottom .content {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 100%;
+}
+
 @media screen and (min-width: 981px) {
-  #one.spotlight {
-    height: auto;
-    min-height: 100vh;
-    overflow: visible;
+  #two.spotlight.right .content {
+    padding-top: 1em;
+    padding-right: 3em;
+    padding-bottom: 6em;
+    padding-left: 3em;
+  }
+}
+
+@media screen and (min-width: 981px) and (max-width: 1280px) {
+  #two.spotlight.right .content {
+    padding-right: 2.5em;
+    padding-left: 2.5em;
+  }
+}
+
+@media screen and (max-width: 980px) {
+  #two.spotlight .content {
+    padding-top: 2.25em !important;
+  }
+}
+
+@media screen and (max-width: 736px) {
+  #two.spotlight .content {
+    padding-top: 1.95em !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #two.spotlight .content {
+    padding-top: 1.65em !important;
   }
 }
 
