@@ -4,66 +4,82 @@ const SectionFour = () => (
   <section id="four" className="wrapper style1 special fade-up">
     <div className="container">
       <header className="major">
-        <h2>Unsere umfassenden Dienstleistungen</h2>
-        <p>End-to-end Digitallösungen für Unternehmen jeder Größe</p>
+        <h2>Bookflow – was Sie erwarten können</h2>
+        <p>
+          Ein System für Ihre Sichtbarkeit und Ihre Termine – modular und auf
+          Ihr Unternehmen zugeschnitten
+        </p>
       </header>
       <div className="box alt">
         <div className="row gtr-uniform">
           <section className="col-4 col-6-medium col-12-xsmall">
-            <span className="icon solid alt major fa-code"></span>
-            <h3>Individuelle Webentwicklung</h3>
+            <span className="icon solid alt major fa-calendar-alt"></span>
+            <h3>Kalender &amp; Verfügbarkeit</h3>
             <p>
-              Maßgeschneiderte Websites für Performance, Sicherheit und nahtlose Nutzererlebnisse.
+              Übersichtliche Terminwahl: Ihre Kundschaft sieht freie Slots und
+              bucht passend zu Ihren Regeln – transparent und nachvollziehbar.
             </p>
           </section>
           <section className="col-4 col-6-medium col-12-xsmall">
-            <span className="icon solid alt major fa-mobile-alt"></span>
-            <h3>Mobile App-Entwicklung</h3>
+            <span className="icon solid alt major fa-user-friends"></span>
+            <h3>Leistungen &amp; Anbieter</h3>
             <p>
-              Native und Cross-Platform Apps, die Engagement und Geschäftserfolg steigern.
+              Definieren Sie Angebote und wer sie erbringt – ideal für Teams,
+              Einzelpraxen oder mehrere Standorte.
             </p>
           </section>
           <section className="col-4 col-6-medium col-12-xsmall">
-            <span className="icon solid alt major fa-paint-brush"></span>
-            <h3>UI/UX Design</h3>
+            <span className="icon solid alt major fa-cog"></span>
+            <h3>Admin &amp; Organisation</h3>
             <p>
-              Ästhetische, intuitive Interfaces, die Usability und Markenwahrnehmung verbessern.
+              Kundenstammdaten, Konfiguration und Abläufe zentral steuern –
+              damit im Alltag alles rund läuft.
             </p>
           </section>
           <section className="col-4 col-6-medium col-12-xsmall">
-            <span className="icon solid alt major fa-shopping-cart"></span>
-            <h3>E-Commerce Lösungen</h3>
+            <span className="icon solid alt major fa-globe"></span>
+            <h3>Sprachen &amp; Inhalte</h3>
             <p>
-              Leistungsstarke Online-Shops mit sicheren Zahlungssystemen und Warenwirtschaft.
+              Texte und Sprachen auf Ihre Zielgruppe abstimmen – Bookflow lässt
+              sich inhaltlich an Ihre Kommunikation anpassen.
             </p>
           </section>
           <section className="col-4 col-6-medium col-12-xsmall">
-            <span className="icon solid alt major fa-chart-line"></span>
-            <h3>Digitale Strategie</h3>
+            <span className="icon solid alt major fa-palette"></span>
+            <h3>Design &amp; Marke</h3>
             <p>
-              Datengetriebene Konzepte zur Maximierung Ihrer Online-Präsenz und ROI.
+              Look-and-Feel an Ihr Corporate Design – für einen seriösen,
+              einheitlichen Auftritt über die gesamte Buchungsstrecke.
             </p>
           </section>
           <section className="col-4 col-6-medium col-12-xsmall">
-            <span className="icon solid alt major fa-headset"></span>
-            <h3>Laufender Support</h3>
+            <span className="icon solid alt major fa-handshake"></span>
+            <h3>Umsetzung mit Appventure</h3>
             <p>
-              Kontinuierlicher Wartungsservice, Updates und Optimierungen.
+              Wir liefern die <strong>Website zur Präsentation</strong> und die{" "}
+              <strong>Terminbuchung</strong> – abgestimmt auf Ihr Geschäft. Für
+              Bestellung und Beratung: <a href="#five">Kontakt am Seitenende</a>
+              .
             </p>
           </section>
         </div>
       </div>
       <footer className="major">
         <ul className="actions special">
-          {/* <li>
-            <a href="#" className="button">
-              Gesamtleistungskatalog
+          <li>
+            <a
+              href="https://demo-termin.appventuregmbh.com"
+              className="button primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Jetzt Live-Demo testen
             </a>
-          </li> */}
+          </li>
         </ul>
       </footer>
     </div>
   </section>
 );
 
-export default SectionFour; 
+export default SectionFour;

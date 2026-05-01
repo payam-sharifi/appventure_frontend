@@ -1,9 +1,11 @@
 import React from "react";
 
+const DEMO_URL = "https://demo-termin.appventuregmbh.com";
+
 const Header = () => (
   <header id="header">
     <h1 id="logo">
-      <a href="index.html">appventuregmbh.com</a>
+      <a href="/">Bookflow · Appventure</a>
     </h1>
     <nav id="nav">
       <ul>
@@ -11,42 +13,19 @@ const Header = () => (
           <a href="/">Startseite</a>
         </li>
         <li>
-          <a href="#four">Leistungen</a>
-          {/* <ul>
-            <li>
-              <a href="web-entwicklung.html">Webentwicklung</a>
-            </li>
-            <li>
-              <a href="app-entwicklung.html">App-Entwicklung</a>
-            </li>
-            <li>
-              <a href="ui-ux.html">UI/UX Design</a>
-            </li>
-            <li>
-              <a href="#">Speziallösungen</a>
-              <ul>
-                <li>
-                  <a href="#">E-Commerce</a>
-                </li>
-                <li>
-                  <a href="#">Enterprise Apps</a>
-                </li>
-                <li>
-                  <a href="#">Progressive Web Apps</a>
-                </li>
-                <li>
-                  <a href="#">Individuelle CMS</a>
-                </li>
-              </ul>
-            </li>
-          </ul> */}
+          <a href="#bookflow">Bookflow</a>
         </li>
-        {/* <li>
-          <a href="portfolio.html">Portfolio</a>
-        </li> */}
+        <li>
+          <a href="#four">Leistungen</a>
+        </li>
+        <li>
+          <a href={DEMO_URL} target="_blank" rel="noopener noreferrer">
+            Live-Demo
+          </a>
+        </li>
         <li>
           <a href="#five" className="button primary">
-            Angebot anfordern
+            Kontakt
           </a>
         </li>
       </ul>
@@ -54,4 +33,4 @@ const Header = () => (
   </header>
 );
 
-export default Header; 
+export default Header;

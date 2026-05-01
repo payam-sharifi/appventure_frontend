@@ -1,25 +1,31 @@
 import React from "react";
 
+const DEMO_URL = "https://demo-termin.appventuregmbh.com";
+
 const SectionTwo = () => (
   <section id="two" className="spotlight style2 right">
     <span className="image fit main">
-      <img src="/images/pic03.jpg" alt="Webentwicklungsprozess" />
+      <img src="/images/pic03.jpg" alt="" />
     </span>
     <div className="content">
       <header>
-        <h2>Unser Entwicklungsprozess</h2>
-        <p>Transparent, kooperativ und ergebnisorientiert</p>
+        <h2>Professionell auftreten – für Ihre Kundschaft</h2>
+        <p>Terminbuchung in wenigen Klicks</p>
       </header>
       <p>
-        Wir arbeiten nach einer agilen Methodik, die Sie in jede Phase einbindet. Vom ersten Konzept bis zum finalen Launch gewährleistet unser Prozess, dass Ihre Vision perfekt in die digitale Realität umgesetzt wird. Regelmäßige Updates, Testphasen und iterative Verbesserungen garantieren ein Endergebnis, das alle Erwartungen übertrifft.
+        Bookflow macht den Ablauf für Ihre Kundinnen und Kunden so einfach wie
+        möglich: Leistung wählen, Anbieter oder Ressource auswählen, Datum und
+        Uhrzeit finden – ohne Umwege. So bleibt der Eindruck professionell und
+        Ihr Alltag entlastet sich von unnötigen Telefonaten und E-Mail-Pingpong.
       </p>
-      <ul className="actions">
-        {/* <li>
-          <a href="#" className="button">
-            Mehr über unsere Methodik
-          </a>
-        </li> */}
-      </ul>
+      <p>
+        Sie möchten sehen, wie sich das anfühlt? In der{" "}
+        <a href={DEMO_URL} target="_blank" rel="noopener noreferrer">
+          Live-Demo
+        </a>{" "}
+        können Sie den kompletten Buchungsweg ausprobieren – überzeugen Sie sich
+        selbst, bevor Sie sich entscheiden.
+      </p>
     </div>
     <a href="#three" className="goto-next scrolly">
       Weiter
@@ -27,4 +33,4 @@ const SectionTwo = () => (
   </section>
 );
 
-export default SectionTwo; 
+export default SectionTwo;

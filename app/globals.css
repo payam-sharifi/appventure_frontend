@@ -26,3 +26,105 @@ body {
     text-wrap: balance;
   }
 }
+
+@media screen and (min-width: 981px) {
+  #one.spotlight {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+}
+
+/* Homepage: theme expects body.landing — we mount .landing on #page-wrapper instead */
+#page-wrapper.landing {
+  padding-top: 0;
+}
+
+body:has(#page-wrapper.landing) #header {
+  background: transparent;
+  box-shadow: none;
+  position: absolute;
+}
+
+/* Banner: drop legacy ::before valign hack — it clashes with flex .content */
+#banner:has(.banner-content-row)::before {
+  content: none !important;
+  display: none !important;
+}
+
+#banner:has(.banner-content-row) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+}
+
+/* Banner: split row — copy left, image right */
+#banner .content.banner-content-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  width: min(92vw, 75rem);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+  padding: calc(3.5em + 0.35rem) clamp(1rem, 2.5vw, 1.5rem) 2rem
+    clamp(1rem, 2.5vw, 1.5rem);
+  box-sizing: border-box;
+}
+
+#banner .content.banner-content-row header {
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  text-align: left;
+  margin-top: 0;
+}
+
+#banner .content.banner-content-row header h2 {
+  margin-top: 0;
+}
+
+#banner .content.banner-content-row .banner-content-row__actions {
+  justify-content: flex-start;
+  margin-top: 1.5rem;
+}
+
+#banner .content.banner-content-row .image {
+  display: block;
+  flex: 0 0 auto;
+  width: clamp(120px, 28vw, 340px);
+  height: auto;
+  margin-left: 0;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+#banner .content.banner-content-row .image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  border-radius: 0.75rem;
+  object-fit: contain;
+}
+
+@media screen and (max-width: 720px) {
+  #banner .content.banner-content-row {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #banner .content.banner-content-row header {
+    flex: 1 1 100%;
+    max-width: 28rem;
+  }
+
+  #banner .content.banner-content-row .image {
+    width: min(18rem, 100%);
+  }
+}
